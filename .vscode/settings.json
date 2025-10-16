@@ -1,0 +1,29 @@
+{
+  // ✅ suggestions classiques
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  "editor.wordBasedSuggestions": true,
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.suggest.showSnippets": true,
+  "editor.snippetSuggestions": "top",
+  "editor.tabCompletion": "onlySnippets",
+
+  // 🚫 pas d'IA, pas de texte qui s’écrit tout seul
+  "editor.inlineSuggest.enabled": false,
+  "editor.suggest.preview": false,
+
+  // confort
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.parameterHints.enabled": false,
+
+  // (facultatif) éviter les insertions “trop intelligentes” en JS/TS
+  "javascript.suggest.completeFunctionCalls": false,
+  "typescript.suggest.completeFunctionCalls": false,
+
+  // (si Copilot installé) désactiver l’IA
+  "github.copilot.inlineSuggest.enable": false,
+  "github.copilot.enable": { "*": false }
+}
