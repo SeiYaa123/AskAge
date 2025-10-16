@@ -5,7 +5,7 @@
     "comments": false,
     "strings": false
   },
-  "editor.wordBasedSuggestions": true,
+  "editor.wordBasedSuggestions": "matchingDocuments",
   "editor.suggestOnTriggerCharacters": true,
   "editor.suggest.showSnippets": true,
   "editor.snippetSuggestions": "top",
